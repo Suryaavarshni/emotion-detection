@@ -1,0 +1,11 @@
+last_checkpoint*.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+hf_cache/
+glove*.txt
+*.zip
+.env
+*.gdoc
+*.gsheet
+cloudflared*
